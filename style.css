@@ -1,0 +1,53 @@
+body {
+  font-family: Impact, fantasy	;
+  background: #fff8f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  
+  background-image: url('images/fond.jpg'), url('images/fond2.jpg'); /* chemin vers ton image */
+  background-size: contain, contain;       /* pour que l'image couvre tout l'écran */
+  background-position: left, 300px;  /* centrer l'image */
+  background-repeat: no-repeat, no-repeat; /* éviter les répétitions */
+  text-align: center;
+  padding: 2em;
+  background-color: #ffb6c1
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  background: #ffe0cc;
+  list-style: none;
+  padding: 1em;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 1em;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+section {
+  padding: 2em;
+  border-bottom: 1px solid #ddd;
+}
+
+h2 {
+  color: #cc6600;
+}
+
+footer {
+  text-align: center;
+  background: #ffcc99;
+  padding: 1em;
+  font-style: italic;
+}
